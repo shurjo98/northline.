@@ -7,6 +7,9 @@ export const site = {
   // WhatsApp number. wa.me opens a chat in the app or on WhatsApp Web.
   whatsapp: "+86 132 5050 1245",
   whatsappHref: "https://wa.me/8613250501245",
+  // US sales line (phone calls).
+  salesPhone: "+1 (929) 578-3968",
+  salesPhoneHref: "tel:+19295783968",
   // 北京市海淀区中关村大街18号B座9层906-B28, 中国
   address: [
     "906-B28, 9th Floor, Building B",

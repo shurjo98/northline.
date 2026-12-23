@@ -1,6 +1,24 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Google tag (Google Tag Manager container GTM-M4CWC47L).
+         It only loads after the visitor accepts cookies in the banner (src/components/CookieBanner.jsx). -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied' });
+      window.loadGoogleTag = function () {
+        if (window.googleTagLoaded) return;
+        window.googleTagLoaded = true;
+        gtag('consent', 'update', { analytics_storage: 'granted' });
+        gtag('js', new Date());
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-M4CWC47L';
+        document.head.appendChild(s);
+      };
+      try { if (localStorage.getItem('cookie-consent') === 'accepted') window.loadGoogleTag(); } catch (e) {}
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#f5f5f7" />
