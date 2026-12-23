@@ -1118,3 +1118,154 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
   .knowledge-ask-form { padding: 5px; }
   .knowledge-ask-form > svg { display: none; }
 }
+
+/* Pricing */
+.pricing-section { padding: 130px 6vw 120px; background: #f5f5f7; scroll-margin-top: 72px; }
+.pricing-inner { max-width: var(--page-width); margin: 0 auto; }
+.pricing-heading { max-width: 720px; }
+.pricing-heading h2 { margin: 0; font-size: clamp(38px, 5.3vw, 66px); font-weight: 600; line-height: 1.05; letter-spacing: -.07em; }
+.pricing-heading > p:last-child { margin: 20px 0 0; max-width: 540px; color: var(--muted); font-size: 15px; line-height: 1.7; }
+.pricing-controls { margin: 56px 0 26px; display: flex; flex-direction: column; gap: 18px; }
+.price-products { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; padding: 6px; border-radius: 22px; background: #e8e8ed; }
+.price-products button { display: flex; flex-direction: column; align-items: flex-start; gap: 3px; padding: 14px 16px; border: 0; border-radius: 17px; background: transparent; color: var(--muted); text-align: left; transition: background .25s ease, color .25s ease, box-shadow .25s ease; }
+.price-products button strong { color: var(--ink); font-size: 14px; font-weight: 600; letter-spacing: -.02em; }
+.price-products button small { font-size: 11px; }
+.price-products button:hover { background: rgba(255,255,255,.55); }
+.price-products button.active { background: #fff; box-shadow: 0 4px 16px rgba(0,0,0,.07); }
+.price-products button.active strong { color: var(--accent); }
+.price-toggles { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 30px; }
+.price-toggle-group { display: flex; align-items: center; gap: 12px; }
+.price-toggle-group > span { color: var(--soft); font-size: 11px; font-weight: 550; }
+.price-segmented { display: inline-flex; gap: 3px; padding: 4px; border-radius: 999px; background: #e8e8ed; }
+.price-segmented button { display: inline-flex; align-items: center; gap: 7px; padding: 8px 14px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: 12px; font-weight: 550; transition: background .2s ease, color .2s ease; }
+.price-segmented button.active { background: var(--ink); color: #fff; }
+.price-save-badge { padding: 3px 7px; border-radius: 999px; background: #dcfce7; color: #15803d; font-size: 10px; font-weight: 650; }
+.price-segmented button.active .price-save-badge { background: #22c55e; color: #fff; }
+
+.price-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
+.price-card { position: relative; display: flex; flex-direction: column; padding: 30px 28px 28px; border: 1px solid #e3e3e8; border-radius: var(--radius); background: #fff; transition: border-color .25s ease, box-shadow .25s ease, transform .8s cubic-bezier(.2,.7,.2,1), opacity .8s cubic-bezier(.2,.7,.2,1); }
+.price-card:hover { box-shadow: 0 18px 44px rgba(0,0,0,.07); }
+.price-card.is-popular { background: var(--ink); border-color: var(--ink); color: #fff; }
+.price-card.is-selected { box-shadow: 0 0 0 3px var(--accent); border-color: var(--accent); }
+.price-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.price-card h3 { margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -.04em; }
+.price-popular-badge { padding: 5px 10px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 10px; font-weight: 650; letter-spacing: .02em; }
+.price-card-blurb { margin: 8px 0 26px; color: var(--muted); font-size: 13px; line-height: 1.55; }
+.price-card.is-popular .price-card-blurb, .price-card.is-popular .price-once, .price-card.is-popular .price-from { color: #a1a1a6; }
+.price-amount { display: flex; align-items: baseline; gap: 8px; }
+.price-from { color: var(--soft); font-size: 12px; }
+.price-number { font-size: clamp(38px, 3.6vw, 50px); font-weight: 600; letter-spacing: -.06em; line-height: 1; font-variant-numeric: tabular-nums; }
+.price-once { margin: 10px 0 0; color: var(--muted); font-size: 12px; }
+.price-care { margin: 16px 0 0; padding: 11px 13px; border-radius: 12px; background: #f5f5f7; color: var(--ink); font-size: 12px; font-weight: 550; font-variant-numeric: tabular-nums; }
+.price-care s { color: var(--soft); font-weight: 450; }
+.price-care > span:last-child { color: var(--soft); font-weight: 450; }
+.price-card.is-popular .price-care { background: rgba(255,255,255,.08); color: #fff; }
+.price-card.is-popular .price-care s, .price-card.is-popular .price-care > span:last-child { color: #8e8e93; }
+.price-features { flex: 1; margin: 24px 0 28px; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 11px; }
+.price-features li { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; line-height: 1.45; }
+.price-features svg { flex-shrink: 0; margin-top: 2px; color: var(--accent); }
+.price-card.is-popular .price-features svg { color: #5eb1ff; }
+.price-choose { display: inline-flex; justify-content: center; align-items: center; gap: 9px; min-height: 46px; border: 1px solid #d2d2d7; border-radius: 999px; background: transparent; color: var(--ink); font-size: 12px; font-weight: 600; transition: background .2s ease, color .2s ease, border-color .2s ease, transform .2s ease; }
+.price-choose:hover { background: var(--ink); border-color: var(--ink); color: #fff; transform: translateY(-1px); }
+.price-card.is-popular .price-choose { background: var(--accent); border-color: var(--accent); color: #fff; }
+.price-card.is-popular .price-choose:hover { background: #0062c5; }
+.price-card.is-selected .price-choose { background: #e8f2fd; border-color: #e8f2fd; color: var(--accent); }
+.price-card.is-popular.is-selected .price-choose { background: #fff; border-color: #fff; color: var(--accent); }
+.price-footnote { margin: 18px 0 0; color: var(--soft); font-size: 11px; line-height: 1.6; }
+
+.price-estimator { margin-top: 90px; display: grid; grid-template-columns: 1.2fr .8fr; gap: 20px; align-items: start; scroll-margin-top: 96px; }
+.price-estimator-controls, .price-summary { padding: 34px; border-radius: var(--radius); background: #fff; border: 1px solid #e3e3e8; }
+.price-estimator-controls h3 { margin: 0; font-size: 30px; font-weight: 600; letter-spacing: -.05em; }
+.price-estimator-intro { margin: 10px 0 24px; color: var(--muted); font-size: 13px; line-height: 1.6; }
+.price-estimator-intro strong { color: var(--ink); font-weight: 600; }
+.price-option-list { display: flex; flex-direction: column; gap: 8px; }
+.price-option { width: 100%; display: flex; align-items: center; gap: 14px; padding: 15px 16px; border: 1px solid #e3e3e8; border-radius: 16px; background: #fff; color: var(--ink); text-align: left; transition: border-color .2s ease, background .2s ease; }
+button.price-option:hover { border-color: #c7c7cc; }
+.price-option.is-on { border-color: var(--accent); background: #f3f8fe; }
+.price-option-copy { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.price-option-copy strong { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; font-weight: 600; }
+.price-option-copy small { color: var(--muted); font-size: 11px; line-height: 1.45; }
+.price-option-price { color: var(--ink); font-size: 13px; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.price-check { width: 20px; height: 20px; flex-shrink: 0; display: grid; place-items: center; border: 1.5px solid #c7c7cc; border-radius: 6px; color: #fff; transition: background .2s ease, border-color .2s ease; }
+.price-option.is-on .price-check { background: var(--accent); border-color: var(--accent); }
+.price-switch { position: relative; width: 34px; height: 20px; flex-shrink: 0; border-radius: 999px; background: #d2d2d7; transition: background .2s ease; }
+.price-switch i { position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.2); transition: transform .2s ease; }
+.price-option.is-on .price-switch { background: var(--accent); }
+.price-option.is-on .price-switch i { transform: translateX(14px); }
+.price-stepper { display: flex; align-items: center; gap: 4px; padding: 3px; border-radius: 999px; background: #f0f0f3; }
+.price-stepper button { width: 30px; height: 30px; display: grid; place-items: center; border: 0; border-radius: 50%; background: #fff; color: var(--ink); box-shadow: 0 1px 2px rgba(0,0,0,.08); }
+.price-stepper button:disabled { opacity: .35; cursor: default; }
+.price-stepper output { min-width: 22px; text-align: center; font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+
+.price-summary { position: sticky; top: 96px; background: var(--ink); border-color: var(--ink); color: #fff; }
+.price-summary-label { margin: 0 0 18px; color: #8e8e93; font-size: 10px; font-weight: 650; letter-spacing: .15em; }
+.price-lines { margin: 0; padding: 0 0 16px; list-style: none; display: flex; flex-direction: column; gap: 10px; border-bottom: 1px solid rgba(255,255,255,.12); }
+.price-lines li { display: flex; justify-content: space-between; gap: 14px; color: #d1d1d6; font-size: 12px; font-variant-numeric: tabular-nums; animation: price-line-in .35s ease; }
+@keyframes price-line-in { from { opacity: 0; transform: translateY(-4px); } }
+.price-total { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 20px 0 22px; }
+.price-total > span:first-child { color: #a1a1a6; font-size: 12px; }
+.price-total-number { font-size: clamp(34px, 3.4vw, 46px); font-weight: 600; letter-spacing: -.06em; line-height: 1; font-variant-numeric: tabular-nums; }
+.price-summary-meta { display: grid; gap: 12px; margin-bottom: 24px; }
+.price-summary-meta > div { display: grid; grid-template-columns: 90px 1fr; column-gap: 12px; align-items: baseline; }
+.price-summary-meta > div > span { color: #8e8e93; font-size: 11px; }
+.price-summary-meta strong { font-size: 14px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.price-summary-meta small { grid-column: 2; color: #8e8e93; font-size: 11px; }
+.price-email { display: flex; justify-content: center; align-items: center; gap: 9px; min-height: 48px; border-radius: 999px; background: var(--accent); color: #fff; font-size: 13px; font-weight: 600; transition: background .2s ease, transform .2s ease; }
+.price-email:hover { background: #0062c5; transform: translateY(-1px); }
+.price-copy { width: 100%; display: flex; justify-content: center; align-items: center; gap: 7px; margin-top: 8px; padding: 11px; border: 0; background: transparent; color: #d1d1d6; font-size: 12px; }
+.price-copy:hover { color: #fff; }
+.price-summary-note { margin: 8px 0 0; color: #8e8e93; font-size: 11px; line-height: 1.6; text-align: center; }
+
+.price-faq { margin-top: 110px; display: grid; grid-template-columns: .8fr 1.2fr; gap: 40px; }
+.price-faq-heading h3 { margin: 0; font-size: clamp(30px, 3.6vw, 44px); font-weight: 600; letter-spacing: -.06em; }
+.price-faq-list { border-top: 1px solid #d7d7dc; }
+.price-faq-item { border-bottom: 1px solid #d7d7dc; }
+.price-faq-item > button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 20px; padding: 22px 0; border: 0; background: transparent; color: var(--ink); text-align: left; font-size: 16px; font-weight: 550; letter-spacing: -.02em; }
+.price-faq-item > button svg { flex-shrink: 0; color: var(--soft); transition: transform .3s ease; }
+.price-faq-item.is-open > button svg { transform: rotate(45deg); color: var(--accent); }
+.price-faq-answer { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .35s ease; }
+.price-faq-answer > p { overflow: hidden; margin: 0; max-width: 620px; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.price-faq-item.is-open .price-faq-answer { grid-template-rows: 1fr; }
+.price-faq-item.is-open .price-faq-answer > p { padding-bottom: 22px; }
+
+/* Contact: call or visit */
+.contact-visit-block { max-width: 600px; }
+.contact-visit-block a, .contact-visit-block address { display: flex; align-items: flex-start; gap: 12px; padding: 17px 0; border-bottom: 1px solid var(--line); font-size: 15px; font-style: normal; line-height: 1.55; letter-spacing: -.02em; }
+.contact-visit-block a { transition: color .2s ease; }
+.contact-visit-block a:hover { color: var(--accent); }
+.contact-visit-block svg { flex-shrink: 0; margin-top: 3px; color: var(--soft); }
+.contact-visit-block .contact-links-block { margin-top: 36px; }
+.footer-contact { margin: -38px 0 40px; display: flex; flex-wrap: wrap; gap: 8px 28px; color: var(--muted); font-size: 12px; font-style: normal; line-height: 1.6; }
+.footer-contact a:hover { color: var(--accent); }
+
+@media (max-width: 1000px) {
+  .price-products { grid-template-columns: repeat(2, 1fr); }
+  .price-cards { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+  .price-estimator { grid-template-columns: 1fr; }
+  .price-summary { position: static; }
+  .price-faq { grid-template-columns: 1fr; gap: 10px; }
+}
+@media (max-width: 640px) {
+  .pricing-section { padding: 90px 16px 80px; }
+  .pricing-controls { margin-top: 40px; }
+  .price-products button { padding: 11px 12px; }
+  .price-products button strong { font-size: 13px; }
+  .price-toggle-group { width: 100%; justify-content: space-between; }
+  .price-card { padding: 26px 22px 22px; }
+  .price-estimator { margin-top: 64px; }
+  .price-estimator-controls, .price-summary { padding: 24px 18px; }
+  .price-option { padding: 13px 12px; gap: 11px; }
+  .price-stepper-row { flex-wrap: wrap; }
+  .price-faq { margin-top: 80px; }
+  .price-faq-item > button { font-size: 15px; }
+  .footer-contact { margin-top: -30px; flex-direction: column; }
+  .contact-visit-block { margin-top: 46px; }
+}
+
+/* WhatsApp */
+.contact-visit-block svg.whatsapp-logo, .whatsapp-logo { color: #25d366; margin-top: 2px; }
+.contact-whatsapp > span { flex: 1; display: flex; flex-direction: column; gap: 2px; }
+.contact-whatsapp small { color: var(--soft); font-size: 12px; letter-spacing: 0; }
+.contact-visit-block .contact-whatsapp-arrow { color: var(--soft); }
+.footer-whatsapp { display: inline-flex; align-items: center; gap: 7px; }
+.footer-whatsapp .whatsapp-logo { margin-top: 0; }

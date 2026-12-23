@@ -1,5 +1,6 @@
 import { ArrowUpRight } from 'lucide-react'
 import { profileLinks, site } from '../data/site'
+import WhatsAppIcon from './WhatsAppIcon'
 import { AppLink } from '../lib/router'
 
 export default function Footer() {
@@ -8,6 +9,7 @@ export default function Footer() {
       <div className="footer-inner">
         <AppLink to="/" className="wordmark footer-wordmark">northline<span className="wordmark-dot">.</span></AppLink>
         <p>Thoughtful software. Built for the real world.</p>
+        <address className="footer-contact"><a href={site.whatsappHref} target="_blank" rel="noreferrer" className="footer-whatsapp" aria-label={`WhatsApp ${site.whatsapp}`}><WhatsAppIcon size={14} className="whatsapp-logo" />{site.whatsapp}</a><span>{site.address.join(', ')}</span></address>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} Northline Studio</span>
           <div className="footer-links">

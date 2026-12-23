@@ -6,6 +6,7 @@ import Reveal from '../components/Reveal'
 import CommerceDemo from '../demos/CommerceDemo'
 import SupportDemo from '../demos/SupportDemo'
 import DocumentDemo from '../demos/DocumentDemo'
+import Pricing from '../components/Pricing'
 
 const demos = {
   commerce: CommerceDemo,
@@ -54,6 +55,8 @@ export default function HomePage() {
           </section>
         )
       })}
+
+      <Pricing />
 
       <section className="difference-section">
         <Reveal className="difference-copy">

@@ -21,6 +21,7 @@ export default function Header() {
 
         <nav className="desktop-nav" aria-label="Main navigation">
           <AppLink to={workTarget} className="nav-link">Work</AppLink>
+          <AppLink to="/#pricing" className="nav-link">Pricing</AppLink>
           <AppLink to="/studio" className="nav-link">Studio</AppLink>
           <AppLink to="/contact" className="nav-link">Contact</AppLink>
           <AppLink to="/contact" className="nav-hire">Hire us <span aria-hidden="true">↗</span></AppLink>
@@ -40,6 +41,7 @@ export default function Header() {
       {menuOpen && (
         <div className="mobile-nav">
           <button onClick={() => closeAndNavigate('/#work')}>Work</button>
+          <button onClick={() => closeAndNavigate('/#pricing')}>Pricing</button>
           <button onClick={() => closeAndNavigate('/studio')}>Studio</button>
           <button onClick={() => closeAndNavigate('/contact')}>Contact</button>
           <button className="mobile-hire" onClick={() => closeAndNavigate('/contact')}>Hire us <span>↗</span></button>
