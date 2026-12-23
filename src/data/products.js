@@ -41,7 +41,7 @@ export const products = [
     title: 'AI Document Assistant',
     tagline: 'Everything the company knows. Easy to find.',
     description:
-      'Make company files searchable across teams, customers, sales, products and service — with answers that point back to their sources.',
+      'Make company files searchable across teams, customers, sales, products and service. Every answer points back to its source.',
     sectionDescription:
       'Index the files your business already owns, then let a new team member find the right process or let a sales colleague retrieve a previous order, product serial and warranty in seconds.',
     demoLabel: 'Company knowledge, connected',

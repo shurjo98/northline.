@@ -44,6 +44,8 @@ Edit `src/data/site.js` and add the Upwork, Fiverr and LinkedIn links when the p
 - `/products/documents` — indexed company knowledge, onboarding and historical sales/warranty lookup
 - `/studio` — studio story and principles
 - `/contact` — email, plus any profile links set in `site.js`
+- `/privacy` — privacy policy (copy in `src/data/legal.js`)
+- `/terms` — terms of use (copy in `src/data/legal.js`)
 
 ## Demo behavior
 

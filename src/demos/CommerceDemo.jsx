@@ -24,7 +24,7 @@ const baseOrders = [
 const saleFromPost = { id: '#FF-2842', customer: 'Maya Rahman', item: 'Arc Desk Lamp', total: '$124.00', status: 'Processing', channel: 'Instagram', date: 'Just now', isNew: true }
 
 const revenueBars = [32, 43, 38, 56, 49, 65, 58, 76, 68, 84, 72, 96]
-const defaultPost = 'A little more room for the things that make every day feel considered. Meet the Arc Desk Lamp — designed to make space for better ideas.'
+const defaultPost = 'A little more room for the things that make every day feel considered. Meet the Arc Desk Lamp. Designed to make space for better ideas.'
 
 const guideSteps = [
   { label: 'Open “Create a post”', hint: 'Click “Create a post” on the left. You’ll write one post for every social account.' },
@@ -163,7 +163,7 @@ export default function CommerceDemo({ compact = false }) {
               <section className="ops-panel ops-composer-panel">
                 <label className="ops-step-title" htmlFor="commerce-post"><span>1</span> Write your post</label>
                 <textarea id="commerce-post" className="ops-post-textarea" value={postText} onChange={(event) => setPostText(event.target.value)} placeholder="Tell your customers what’s new…" />
-                {imageAttached && <div className="ops-post-media"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=480&q=80" alt="Arc desk lamp product" /><div><strong>Arc Desk Lamp</strong><small>Product photo attached</small></div><button aria-label="Remove photo" onClick={() => setImageAttached(false)}><X size={14} /></button></div>}
+                {imageAttached && <div className="ops-post-media"><img src="/images/arc-desk-lamp.jpg" alt="Arc desk lamp product" /><div><strong>Arc Desk Lamp</strong><small>Product photo attached</small></div><button aria-label="Remove photo" onClick={() => setImageAttached(false)}><X size={14} /></button></div>}
 
                 <div className="ops-select-channels">
                   <div className="ops-select-heading"><p className="ops-step-title"><span>2</span> Choose where to post</p><button onClick={() => setSelectedChannels(selectedChannels.length === channels.length ? [] : channels.map((channel) => channel.id))}>{selectedChannels.length === channels.length ? 'Clear all' : 'Select all'}</button></div>
@@ -179,7 +179,7 @@ export default function CommerceDemo({ compact = false }) {
               </section>
               <aside className="ops-publish-aside">
                 <section className="ops-panel ops-distribution-panel"><div className="ops-panel-heading"><div><span className="ops-panel-kicker">STATUS</span><h4>Where your post is going</h4></div></div><div className="ops-distribution-list">{channels.filter((channel) => selectedChannels.includes(channel.id)).map(({ id, name, Icon }) => <div className="ops-distribution-row" key={id}><Icon size={15} /><span>{name}</span><strong className={publishStates[id] || ''}>{publishStates[id] === 'published' ? 'Posted' : publishStates[id] === 'queued' ? 'Sending…' : 'Waiting'}</strong>{publishStates[id] === 'published' ? <CheckCircle2 size={14} /> : <span className="ops-ready-dot" />}</div>)}{selectedChannels.length === 0 && <p className="ops-help-text">No accounts selected.</p>}</div></section>
-                <section className="ops-panel ops-preview-panel"><div className="ops-panel-heading"><div><span className="ops-panel-kicker">PREVIEW</span><h4>How it will look</h4></div></div><div className="ops-social-preview"><div className="ops-preview-account"><span className="ops-avatar">FF</span><div><strong>fieldandform</strong></div></div>{imageAttached ? <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=720&q=80" alt="Arc desk lamp" /> : <div className="ops-preview-no-image">Text-only post</div>}<p>{postText}</p></div></section>
+                <section className="ops-panel ops-preview-panel"><div className="ops-panel-heading"><div><span className="ops-panel-kicker">PREVIEW</span><h4>How it will look</h4></div></div><div className="ops-social-preview"><div className="ops-preview-account"><span className="ops-avatar">FF</span><div><strong>fieldandform</strong></div></div>{imageAttached ? <img src="/images/arc-desk-lamp.jpg" alt="Arc desk lamp" /> : <div className="ops-preview-no-image">Text-only post</div>}<p>{postText}</p></div></section>
               </aside>
             </div>
           )}

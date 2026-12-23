@@ -8,7 +8,7 @@ import DemoGuide from './DemoGuide'
 const files = [
   {
     id: 'onboarding', title: 'New staff handbook', type: 'Staff guide', category: 'People', updated: '21 Nov 2026', icon: Users,
-    excerpt: 'Welcome to the team. During your first week, learn the product catalogue, shadow one customer support session, and review the service ticket workflow. Every customer issue must be logged with the customer name, product model, serial number and a clear description before it is assigned to a technician.',
+    excerpt: 'Welcome to the team. During your first week, learn the product catalogue, shadow one customer support session and review the service ticket workflow. Every customer issue must be logged with the customer name, product model, serial number and a clear description before it is assigned to a technician.',
   },
   {
     id: 'sale', title: 'Sales order SO-2618-044', type: 'Sales record', category: 'Sales', updated: '18 Oct 2026', icon: BriefcaseBusiness,
@@ -38,9 +38,9 @@ const suggested = [
 const answers = [
   {
     keys: ['new', 'first week', 'onboard', 'joined', 'joining', 'learn'],
-    answer: 'In your first week: learn the product catalogue, sit in on one customer support session, and learn how service tickets work. Every ticket needs the customer name, machine model, serial number and a clear description of the problem.',
+    answer: 'In your first week: learn the product catalogue, sit in on one customer support session and learn how service tickets work. Every ticket needs the customer name, machine model, serial number and a clear description of the problem.',
     sourceId: 'onboarding',
-    highlights: ['During your first week, learn the product catalogue, shadow one customer support session, and review the service ticket workflow.'],
+    highlights: ['During your first week, learn the product catalogue, shadow one customer support session and review the service ticket workflow.'],
   },
   {
     keys: ['who bought', 'buyer', 'purchased', 'sold', 'serial', 'arc2', 'so-2618-044', 'invoice', 'customer'],
@@ -62,7 +62,7 @@ const answers = [
   },
   {
     keys: ['clean', 'descal', 'daily care', 'maintain', 'maintenance'],
-    answer: 'Each day, rinse the drip tray and brew head, and wipe the steam wand after every use. Descale once a month with the recommended liquid. Never put the machine or its power cable in water.',
+    answer: 'Each day, rinse the drip tray and brew head. Wipe the steam wand after every use. Descale once a month with the recommended liquid. Never put the machine or its power cable in water.',
     sourceId: 'manual',
     highlights: ['empty and rinse the drip tray.', 'Wipe the steam wand after every use.', 'Descale the machine once a month using the recommended descaling liquid.'],
   },
@@ -158,14 +158,14 @@ export default function DocumentDemo({ compact = false }) {
 
   return (
     <div className={`knowledge-console ${compact ? 'is-compact' : ''}`}>
-      <DemoGuide role="a new employee at a company that sells coffee machines. You need answers, and they’re buried in old files." steps={guideSteps} done={done} onReset={reset} />
+      <DemoGuide role="a new employee at a company that sells coffee machines. You need answers but they’re buried in old files." steps={guideSteps} done={done} onReset={reset} />
 
       <div className="knowledge-topbar"><div className="knowledge-brand"><span className="knowledge-brand-icon"><Sparkles size={17} /></span><div><strong>atlas<span>knowledge</span></strong><small>SEARCH YOUR COMPANY FILES</small></div></div><div className="knowledge-topbar-right"><span className="knowledge-sync"><i /> 5 sample files loaded</span><span className="knowledge-avatar">NS</span></div></div>
 
       <div className="knowledge-body">
         <main className="knowledge-main">
           <section className="knowledge-ask-panel">
-            <div className="knowledge-ask-header"><div className="knowledge-ask-symbol"><Sparkles size={17} /></div><div><h4>Ask anything about the company</h4><p>Get a plain answer, and see exactly which file it came from.</p></div></div>
+            <div className="knowledge-ask-header"><div className="knowledge-ask-symbol"><Sparkles size={17} /></div><div><h4>Ask anything about the company</h4><p>Get a plain answer and see exactly which file it came from.</p></div></div>
             <form className="knowledge-ask-form" onSubmit={(event) => { event.preventDefault(); ask(question) }}><Search size={15} /><input value={question} onChange={(event) => setQuestion(event.target.value)} placeholder="e.g. Who bought machine ARC2-26-01842?" aria-label="Ask a question" /><button type="submit" disabled={!question.trim() || asking}>{asking ? 'Searching…' : 'Ask'} <ArrowRight size={14} /></button></form>
             <div className={`knowledge-suggestions ${hint(0)}`}><span>{answer ? 'TRY ANOTHER QUESTION' : 'EXAMPLE QUESTIONS · TAP ONE'}</span>{suggested.map((item) => <button key={item} className={answer && question === item ? 'active' : ''} onClick={() => ask(item)} disabled={asking}>{item}</button>)}</div>
             {answer && <div className="knowledge-answer">

@@ -13,6 +13,8 @@ export default function Footer() {
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} Northline Studio</span>
           <div className="footer-links">
+            <AppLink to="/privacy">Privacy</AppLink>
+            <AppLink to="/terms">Terms</AppLink>
             <a href={`mailto:${site.email}`}>{site.email}</a>
             {profileLinks.map(({ label, url }) => <a key={label} href={url} target="_blank" rel="noreferrer">{label} <ArrowUpRight size={12} /></a>)}
           </div>

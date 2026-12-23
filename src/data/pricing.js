@@ -65,7 +65,7 @@ export const RUSH_RATE = 0.2
 
 export const faqs = [
   { q: 'How do payments work?', a: 'We agree a fixed price in writing before any work starts. You pay 50% to begin and 50% when the product is ready to launch. Larger projects can be split into monthly milestones.' },
-  { q: 'What does the monthly care plan cover?', a: 'Hosting, security updates, backups, bug fixes and small changes each month. It is optional: you own the code either way, and you can cancel with 30 days’ notice.' },
-  { q: 'Why are your prices lower than many agencies?', a: 'We are a small team without layers of account managers, and we reuse proven building blocks from products we have already made. You pay for the work, not the overheads.' },
-  { q: 'What if I need something that isn’t listed?', a: 'Most projects are a little different. Use the estimate as a starting point, email it to us, and we’ll discuss what you need in a meeting and confirm a fixed price.' },
+  { q: 'What does the monthly care plan cover?', a: 'Hosting, security updates, backups, bug fixes and small changes each month. It is optional. You own the code either way and you can cancel with 30 days’ notice.' },
+  { q: 'Why are your prices lower than many agencies?', a: 'We are a small team without layers of account managers. We also reuse proven building blocks from products we have already made. You pay for the work, not the overheads.' },
+  { q: 'What if I need something that isn’t listed?', a: 'Most projects are a little different. Use the estimate as a starting point, email it to us. We’ll then discuss what you need in a meeting and confirm a fixed price.' },
 ]

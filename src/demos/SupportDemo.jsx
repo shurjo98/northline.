@@ -21,7 +21,7 @@ const answerMap = [
   },
   {
     match: ['descal', 'limescale'],
-    answer: 'Descale once a month, or when the descale light comes on. Use only the descaling liquid named in the guide, and rinse well before you make coffee again.',
+    answer: 'Descale once a month, or when the descale light comes on. Use only the descaling liquid named in the guide. Rinse well before you make coffee again.',
     source: 'Aroma C2 care guide, section 6.3',
     steps: ['Empty the tank and add the descaling liquid and water', 'Start the descale programme from the menu', 'Refill with fresh water and run the rinse', 'Make one test coffee and throw it away'],
   },

@@ -21,11 +21,11 @@ export default function HomePage() {
         <Reveal className="hero-content">
           <p className="eyebrow hero-eyebrow">INDEPENDENT SOFTWARE STUDIO</p>
           <h1>Software that solves<br className="desktop-break" /> business problems<span className="accent-period">.</span></h1>
-          <p className="hero-subline">We build fast, modern web apps with AI — for companies that need them to actually work.</p>
+          <p className="hero-subline">We build fast, modern web apps with AI for companies that need them to actually work.</p>
           <AppLink to="/#work" className="button button-dark">See what we build <ArrowRight size={16} /></AppLink>
         </Reveal>
         <a className="hero-scroll" href="#work" onClick={(event) => { event.preventDefault(); document.getElementById('work')?.scrollIntoView({ behavior: 'smooth' }) }}><span>SCROLL TO EXPLORE</span><ArrowDown size={14} /></a>
-        <div className="hero-index" aria-hidden="true">01 — 04</div>
+        <div className="hero-index" aria-hidden="true">01 / 04</div>
       </section>
 
       <section className="work-intro" id="work">
