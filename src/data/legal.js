@@ -29,7 +29,7 @@ export const privacyPolicy = {
           'When you visit the site: our hosting provider automatically records technical details such as your IP address, browser type, the pages you open and the time of your visit. These are standard server logs.',
           'When you browse the site: Google tools measure how visitors use it. See the next paragraph.',
         ] },
-        'We use Google Tag Manager to load Google tools that show us how visitors use the site, such as which pages are opened and how people found us. These tools may set cookies. They collect your IP address, device type, browser details and the pages you visit. These tools only load if you click “Accept” in our cookie banner. You can change your choice at any time with the “Cookies” link at the bottom of every page. You can also block or delete cookies in your browser settings. You can also install the Google Analytics opt-out browser add-on.',
+        'We use Google Analytics and Google Tag Manager, Google tools that show us how visitors use the site, such as which pages are opened and how people found us. These tools may set cookies. They collect your IP address, device type, browser details and the pages you visit. These tools only load if you click “Accept” in our cookie banner. You can change your choice at any time with the “Cookies” link at the bottom of every page. You can also block or delete cookies in your browser settings. You can also install the Google Analytics opt-out browser add-on.',
         'Our fonts are stored on our own server, so loading a page does not send your details to a font provider.',
         'Please do not send us sensitive personal information such as ID numbers, bank details, health information or details about children.',
       ],

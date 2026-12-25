@@ -1,8 +1,10 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Google tag (Google Tag Manager container GTM-M4CWC47L).
-         It only loads after the visitor accepts cookies in the banner (src/components/CookieBanner.jsx). -->
+    <!-- Google Analytics (G-GZQGF5ZF1G) and Google Tag Manager (GTM-M4CWC47L).
+         Both only load after the visitor accepts cookies in the banner (src/components/CookieBanner.jsx).
+         Analytics is connected directly here, so do NOT also add a Google Analytics tag inside Tag Manager:
+         every visit would be counted twice. -->
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -12,10 +14,13 @@
         window.googleTagLoaded = true;
         gtag('consent', 'update', { analytics_storage: 'granted' });
         gtag('js', new Date());
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtm.js?id=GTM-M4CWC47L';
-        document.head.appendChild(s);
+        gtag('config', 'G-GZQGF5ZF1G');
+        ['https://www.googletagmanager.com/gtag/js?id=G-GZQGF5ZF1G', 'https://www.googletagmanager.com/gtm.js?id=GTM-M4CWC47L'].forEach(function (src) {
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = src;
+          document.head.appendChild(s);
+        });
       };
       try { if (localStorage.getItem('cookie-consent') === 'accepted') window.loadGoogleTag(); } catch (e) {}
     </script>
